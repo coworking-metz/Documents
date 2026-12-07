@@ -282,3 +282,7 @@ Les données personnelles concernant les coworkers sont collectées à l’usage
 L’association Coworking Metz s’engage à ne jamais divulguer à des tiers les informations nominatives communiquées par ses membres.
 
 Conformément aux dispositions du Règlement Général sur la Protection des Données (RGPD), les informations recueillies sont traitées dans le cadre de l’exécution des missions relatives aux activités de l’association Coworking Metz.
+
+#### Localisation
+
+Afin de permettre le déverrouillage automatique du portail piéton depuis l’application mobile Coworking Metz, l’application accède à la localisation de l’appareil de l’utilisateur (y compris via le Bluetooth), uniquement lorsqu’il l’autorise, et uniquement pour détecter sa proximité avec le portail. Cette localisation est traitée en temps réel et n’est jamais stockée sur nos serveurs : seule la requête de déverrouillage du portail est envoyée. Elle n’est ni conservée, ni partagée avec des tiers, et l’utilisateur peut retirer cette autorisation à tout moment dans les réglages de son téléphone.
