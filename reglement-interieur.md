@@ -66,7 +66,7 @@ Un remboursement serait alors effectué au prorata de la consommation (hors adh�
 
 ### Accueil et visites
 
-Toute personne souhaitant venir travailler et/ou découvrir l’espace de coworking doit se manifester au travers d’un rendez-vous pour visiter l’espace.
+Toute personne souhaitant venir travailler et/ou découvrir l’espace de coworking doit se manifester au travers d’un rendez-vous pour visiter l’espace, à demander via la [page de contact](https://www.coworking-metz.fr/contact/).
 
 ### Adhésion
 
@@ -116,7 +116,7 @@ D’autre part, les objets qui sont déposés dans ces casiers ou laissés aille
 
 - **Gestion des présences**
 
-Le décompte des présences est basé sur un outil informatique détectant les machines des coworkers sur le réseau wifi du coworking. Le coworker doit donc exclusivement utiliser le réseau du coworking nommé “_Wifi-du-Poulailler_” et communiquer à l’association l’adresse physique de la carte réseau qu’il utilise pour s’y connecter. Notamment, les changements d’ordinateur doivent être notifiés.
+Le décompte des présences est basé sur un outil informatique détectant les machines des coworkers sur le réseau wifi du coworking. Le coworker doit donc exclusivement utiliser le réseau du coworking nommé “_Wifi-du-Poulailler_” et communiquer à l’association (via la [page de contact](https://www.coworking-metz.fr/contact/)) l’adresse physique de la carte réseau qu’il utilise pour s’y connecter. Notamment, les changements d’ordinateur doivent être notifiés.
 
 - **Réseau informatique**
 
@@ -227,7 +227,7 @@ L’espace de coworking décline toute responsabilité en cas de perte, vol ou d
 
 L’accueil d’un public extérieur à des fins de réunion, groupe de travail, recrutement, entretien, famille, amis, etc. n’est pas possible au sein de l’espace de Coworking (ceci inclus les weekends, vacances, jours fériés, etc.).
 
-Pour tout besoin exceptionnel d’accueil d’une personne extérieure à l’association (invité, amis, client, collaborateur, etc.), vous devrez vous rapprocher d’un membre du Conseil d’Administration (C.A.) ou en faire la demande par voie électronique, et ce à minima 72h avant la date souhaitée.
+Pour tout besoin exceptionnel d’accueil d’une personne extérieure à l’association (invité, amis, client, collaborateur, etc.), vous devrez vous rapprocher d’un membre du Conseil d’Administration (C.A.) ou en faire la demande par voie électronique (via la [page de contact](https://www.coworking-metz.fr/contact/)), et ce à minima 72h avant la date souhaitée.
 
 Le C.A. se réserve le droit d’accepter ou de refuser toute demande.
 
@@ -260,7 +260,7 @@ De façon générale, le niveau sonore restera maitrisé afin de ne pas dérange
 
 Un stage ou une alternance peuvent se dérouler dans notre espace de coworking dans ces conditions :
 
-- En amont de tout accueil, une demande doit être formulée auprès de l’association.
+- En amont de tout accueil, une demande doit être formulée auprès de l’association, via la [page de contact](https://www.coworking-metz.fr/contact/).
 - Le maître de stage / alternant doit avoir fréquenté l’espace de coworking au moins 30 journées au cours des 90 derniers jours.
 - Le maître de stage / alternant doit être présent à minima l’équivalent de 50% du temps de présence du stagiaire. À défaut, le stagiaire / alternant ne pourra plus avoir accès à l’espace de coworking.
 - Le stagiaire / alternant est un coworker à part entière soumis au règlement intérieur du coworking et à sa charte d’utilisation.
@@ -269,7 +269,7 @@ Un stage ou une alternance peuvent se dérouler dans notre espace de coworking d
 Dans tous les cas, l’association se réserve le droit de refuser toute demande, sans avoir à motiver sa décision.
 
 - **Tarifs réduits**
-Les offres d'abonnement et de carnet de tickets à tarif réduits sont destinées aux étudiants et aux personnes en recherche d'emploi. Les membres qui se pensent éligibles doivent se signaler auprès du CA de l'association en fournissant tous les justificatifs nécessaires pour attester de leur situation. Le CA examinera ensuite leur situation afin d'accorder ou non la demande. 
+Les offres d'abonnement et de carnet de tickets à tarif réduits sont destinées aux étudiants et aux personnes en recherche d'emploi. Les membres qui se pensent éligibles doivent se signaler auprès du CA de l'association (via la [page de contact](https://www.coworking-metz.fr/contact/)) en fournissant tous les justificatifs nécessaires pour attester de leur situation. Le CA examinera ensuite leur situation afin d'accorder ou non la demande. 
 
 Les étudiant(e)s ou alternant(e)s qui fréquentent le coworking dans le cadre d'un stage/alternance ne sont pas éligibles au tarif réduit (comme indiqué ci-contre, c'est à l'employeur de payer l'abonnement coworking de son stagiaire/alternant)
 
